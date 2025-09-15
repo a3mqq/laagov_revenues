@@ -1,0 +1,3 @@
+git config git-ftp.url "ftp.rafiq.ly"
+git config git-ftp.user "a3mqq@airports-revenue.rafiq.ly"
+git config git-ftp.password "e?.?}vr4Cqh8"

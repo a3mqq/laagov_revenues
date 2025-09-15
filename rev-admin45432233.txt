@@ -1,0 +1,3 @@
+git config git-ftp.url "ftp.laa-apps.com.ly"
+git config git-ftp.user "usr@revenues.laa-apps.com.ly"
+git config git-ftp.password "Asdf9837642#"

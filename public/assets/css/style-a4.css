@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Almarai:wght@300&display=swap');
+
+/* ==============
+  General
+===================*/
+body {
+  background-repeat: repeat;
+  background: #f9f9f9 !important;
+  font-family: "Almarai", sans-serif;
+  color: #354558;
+  font-size: 13px;
+}
+
+.text-center {
+  text-align: center !important;
+}
+
+th,
+td {
+  text-align: center !important;
+}
+
+.padding-5mm {
+  padding: 5mm !important;
+}
+
+.printable-table {
+  width: 100%;
+  display: table;
+  border-collapse: separate;
+  box-sizing: border-box;
+  text-indent: initial;
+  border-spacing: 0px !important;
+  border-color: grey;
+}
+.printable-table2 {
+  display: table;
+  border-collapse: separate;
+  box-sizing: border-box;
+  text-indent: initial;
+  border-spacing: 0px !important;
+  border-color: grey;
+}
+
+.printable-table thead {
+
+
+  background-color: rgb(234, 251, 255) !important;
+}
+
+.printable-table td,
+.printable-table th {
+  padding: 5px 10px;
+  margin: 0px !important;
+  border: 1px solid #00284d;
+}
+.printable-table2 thead {
+  background-color: rgb(234, 251, 255) !important;
+}
+
+.printable-table2 td,
+.printable-table2 th {
+  padding: 5px 10px;
+  margin: 0px !important;
+  border: 1px solid #00284d;
+}
+
+tr.small {
+  font-size: 10px !important;
+}
+
+.col-print-1 {
+  width: 8%;
+  float: left;
+}
+
+.col-print-2 {
+  width: 16%;
+  float: left;
+}
+
+.col-print-3 {
+  width: 25%;
+  float: left;
+}
+
+.col-print-4 {
+  width: 33%;
+  float: left;
+}
+
+.col-print-5 {
+  width: 42%;
+  float: left;
+}
+
+.col-print-6 {
+  width: 50%;
+  float: left;
+}
+
+.col-print-7 {
+  width: 58%;
+  float: left;
+}
+
+.col-print-8 {
+  width: 66%;
+  float: left;
+}
+
+.col-print-9 {
+  width: 75%;
+  float: left;
+}
+
+.col-print-10 {
+  width: 83%;
+  float: left;
+}
+
+.col-print-11 {
+  width: 92%;
+  float: left;
+}
+
+.col-print-12 {
+  width: 100%;
+  float: left;
+}
+.text-right{
+  text-align: right !important;
+}
+.text-left {
+  text-align: left !important;
+}
+.text-white{
+  color: #fff !important;
+}
